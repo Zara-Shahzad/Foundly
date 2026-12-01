@@ -1,0 +1,50 @@
+node_modules/
+dist/
+build/
+.cache/
+.env*
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+.claude-replay.*
+.tmp-*
+/.figma/design-context/
+
+# Platform-managed agentplat state, not project source. In the
+# client-initiated single-repo workspace layout (make's `Path: "."` spec) the
+# repo root IS the workspace root, so these land inside this repo rather than
+# beside it.
+/.plugins/
+/.opencode-skills/
+
+# Figma Make local tooling
+/.figma/
+
+# Protect local Foundly databases
+/backend/*.db
+/backend/*.sqlite
+/backend/*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Uploaded files
+uploads/
+backend/uploads/
+
+# IDE and OS files
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local backup source files
+*_backup*
+*.backup.*
+*.before_*
+*_before_*
